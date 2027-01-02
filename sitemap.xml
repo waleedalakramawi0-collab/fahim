@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://badraji-lern.vercel.app/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+<url><loc>https://badraji-lern.vercel.app/</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://badraji-lern.vercel.app/hal-1-ibtidai.html</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://badraji-lern.vercel.app/hal-2-ibtidai.html</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://badraji-lern.vercel.app/hal-3-ibtidai.html</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://badraji-lern.vercel.app/hal-4-ibtidai.html</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://badraji-lern.vercel.app/hal-5-ibtidai.html</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://badraji-lern.vercel.app/hal-6-ibtidai.html</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://badraji-lern.vercel.app/hal-1-mutawassit.html</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://badraji-lern.vercel.app/hal-2-mutawassit.html</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://badraji-lern.vercel.app/hal-3-mutawassit.html</loc><lastmod>2027-01-02</lastmod></url>
 </urlset>
